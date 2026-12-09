@@ -1,4 +1,4 @@
-tests/files.c
+tests/example.c
 
 src/asmio.c
 src/asmlib.c
