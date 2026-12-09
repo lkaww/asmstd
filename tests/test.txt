@@ -1,0 +1,2 @@
+fprint is working!
+second string too!

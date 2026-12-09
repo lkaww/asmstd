@@ -1,4 +1,9 @@
 #pragma once
 
-void print(const char* msg, int size);
-void scan(const char* buf, int maxsize);
+void print(char* msg, int size);
+void fprint(int fd, char* msg, int size);
+
+void scan(char* buf, int maxsize);
+
+int open(char* filename);
+void close(int fd);

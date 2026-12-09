@@ -26,7 +26,7 @@ int main() {
 }
 ```
 
-This example in main.c
+This example in tests/example.c
 ## Installation
 
 The project is currently only for Linux. To install, you need to clone the repository. 

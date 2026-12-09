@@ -7,6 +7,6 @@ void* alloc(long len) {
     return asm_alloc(0, len, 3);
 }
 
-void free(const void* ptr, long len) {
+void free(void* ptr, long len) {
     asm_free(ptr, len);
 }

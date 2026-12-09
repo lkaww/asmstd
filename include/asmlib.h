@@ -1,4 +1,4 @@
 #pragma once
 
 void* alloc(long size);
-void free(const void* ptr, long len);
+void free(void* ptr, long len);

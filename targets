@@ -1,0 +1,7 @@
+tests/files.c
+
+src/asmio.c
+src/asmlib.c
+
+obj/asmio.o
+obj/asmlib.o
