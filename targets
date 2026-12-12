@@ -2,6 +2,7 @@ tests/example.c
 
 src/asmio.c
 src/asmlib.c
+src/string.c
 
 obj/asmio.o
 obj/asmlib.o

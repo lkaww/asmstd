@@ -1,4 +1,6 @@
 #pragma once
 
-void* alloc(long size);
-void free(void* ptr, long len);
+#include "asmdef.h"
+
+void* alloc(size_t size);
+void free(void* ptr, size_t len);

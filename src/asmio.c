@@ -1,19 +1,20 @@
 #include "asmio.h"
+#include "string.h"
 
 void asm_print(int rax, int rdi, char* rsi, int rdx);
 int asm_open(char* rdi, int rsi, int rdx);
 void asm_close(int rdi);
 
-void print(char* msg, int size) {
-    asm_print(1, 1, msg, size);
+void print(char* msg) {
+    asm_print(1, 1, msg, strlen(msg));
 }
 
 void scan(char* buf, int maxsize) {
     asm_print(0, 0, buf, maxsize);
 }
 
-void fprint(int fd, char* msg, int size) {
-    asm_print(1, fd, msg, size);
+void fprint(int fd, char* msg) {
+    asm_print(1, fd, msg, strlen(msg));
 }
 
 void fscan(int fd, char* buf, int maxsize) {
