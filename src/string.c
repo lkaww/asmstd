@@ -1,5 +1,4 @@
 #include "string.h"
-#include "asmlib.h"
 #include "asmdef.h"
 
 size_t strlen(char* str) {
@@ -18,6 +17,10 @@ void strcat(char* dst, char* src) {
     for (i; src[i]; i++) {
         dst[len + i] = src[i];
     }
+}
 
-    dst[len + i] = '\0';
+void strcpy(char* dst, char* src) {
+    for (int i = 0; src[i]; i++) {
+        dst[i] = src[i];
+    }
 }
